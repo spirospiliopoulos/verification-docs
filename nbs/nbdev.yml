@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "verification-docs"
+  site-url: "https://spirospiliopoulos.github.io/verification-docs"
+  description: "Notes on verification"
+  repo-branch: main
+  repo-url: "https://github.com/spirospiliopoulos/verification-docs"
